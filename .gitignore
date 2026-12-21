@@ -33,4 +33,3 @@ contrib/vstudio/vc143/arm
 contrib/vstudio/vc143/arm64
 contrib/nuget/bin
 contrib/nuget/obj
-*.included
